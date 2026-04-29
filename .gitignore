@@ -1,0 +1,57 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Translation outputs
+src/translations/*
+!src/translations/.gitkeep
+src/pdf_images/*
+!src/pdf_images/.gitkeep
+
+# PDFs
+*.pdf
+
+# Logs
+*.log
+
+# Temporary files
+tmp/
+temp/
+*.tmp

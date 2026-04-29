@@ -1,0 +1,29 @@
+name: Publish SKILL
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Create SKILL bundle
+      run: |
+        mkdir -p dist
+        tar -czf dist/paper-translator-skill.tar.gz \
+          src/ \
+          docs/ \
+          templates/ \
+          SKILL.md \
+          requirements.txt
+        
+    - name: Upload SKILL artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: paper-translator-skill
+        path: dist/paper-translator-skill.tar.gz
